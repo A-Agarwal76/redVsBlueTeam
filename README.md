@@ -10,7 +10,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square&logo=python" alt="Python 3.10+" />
   <img src="https://img.shields.io/badge/streamlit-1.32%2B-FF4B4B?style=flat-square&logo=streamlit" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License" />
   <img src="https://img.shields.io/badge/scikit--learn-1.4%2B-F7931E?style=flat-square&logo=scikit-learn" alt="scikit-learn" />
 </p>
 
@@ -483,11 +482,7 @@ Contributions are welcome! Here are some areas for improvement:
 - [ ] Persistent storage for run history and trend analysis
 - [ ] MITRE ATT&CK framework mapping for attacks and mitigations
 
----
 
-## 📄 License
-
-This project is open source. See the [LICENSE](LICENSE) file for details.
 
 ---
 
